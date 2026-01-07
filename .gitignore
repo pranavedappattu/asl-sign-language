@@ -1,0 +1,7 @@
+env/
+Logs/
+Logs_CNN/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
